@@ -4,8 +4,6 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <title>MathDrill — Times Tables & Mental Math</title>
-<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-database-compat.js"></script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -258,7 +256,7 @@ nav{position:sticky;top:0;z-index:100;background:#06090fee;backdrop-filter:blur(
 // Firebase
 let db;
 try {
-  firebase.initializeApp({
+  if(!firebase.apps.length) firebase.initializeApp({
     apiKey:"AIzaSyAfflbNLrrn95tPvLW0bzR8Q4iAqOKUOrM",
     authDomain:"sdvb-d16b2.firebaseapp.com",
     databaseURL:"https://sdvb-d16b2-default-rtdb.firebaseio.com",
